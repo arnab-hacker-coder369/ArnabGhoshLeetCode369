@@ -6,5 +6,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/arnab-hacker-coder369/ArnabGhoshLeetCode369/tree/master/0053-maximum-subarray) |
 | [0485-max-consecutive-ones](https://github.com/arnab-hacker-coder369/ArnabGhoshLeetCode369/tree/master/0485-max-consecutive-ones) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/arnab-hacker-coder369/ArnabGhoshLeetCode369/tree/master/0053-maximum-subarray) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/arnab-hacker-coder369/ArnabGhoshLeetCode369/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
